@@ -1,0 +1,137 @@
+Create a professional, modern single-page website for Nexus Automations, a UK-based AI automation consultancy. The website should be sleek, conversion-focused, and appeal to small-to-medium businesses looking for custom AI solutions.
+
+## Company Details
+- Company Name: Nexus Automations
+- Website: nexus-automations.co.uk
+- Legal: A trading name of VPN Software Limited
+- Location: United Kingdom
+- Tagline: "Intelligent Automation for Growing Businesses"
+
+## Brand Guidelines
+- Colour palette: Deep navy blue (#1a365d) as primary, electric blue (#3182ce) as accent, white backgrounds, subtle grey (#f7fafc) sections
+- Typography: Clean sans-serif (Inter or similar), professional but approachable
+- Style: Minimalist, modern, trustworthy, tech-forward but not intimidating
+
+## Website Sections
+
+### 1. Hero Section
+- Bold headline: "AI Automation That Works While You Sleep"
+- Subheadline: "Custom AI solutions that handle your calls, bookings, and customer enquiries – so you can focus on growing your business"
+- CTA button: "Book a Free Consultation"
+- Background: Subtle animated gradient or abstract AI-themed graphic
+
+### 2. Problem/Solution Section
+- Headline: "Stop Losing Customers to Missed Calls and Slow Responses"
+- Brief text about how SMBs lose business due to manual processes, missed enquiries, after-hours calls
+- Transition to how Nexus Automations solves this
+
+### 3. Services Section - "What We Automate"
+Display as cards or grid with icons:
+
+1. **AI Receptionist**
+   "24/7 virtual receptionist that answers calls, qualifies leads, and books appointments – perfect for dental practices, clinics, and salons"
+
+2. **WhatsApp Booking Assistant**
+   "Convert WhatsApp messages into confirmed bookings automatically – ideal for restaurants, spas, and service businesses"
+
+3. **AI Phone Agent**
+   "Intelligent phone system that handles reservations, answers FAQs, and routes complex queries to your team"
+
+4. **Lead Qualification Bot**
+   "Capture and qualify website leads instantly, scoring prospects and routing hot leads to your sales team"
+
+5. **Customer Support Automation**
+   "AI-powered support that handles common queries, processes returns, and escalates when needed"
+
+6. **Invoice & Payment Reminders**
+   "Automated follow-ups for outstanding invoices via email, SMS, or WhatsApp – improving cash flow"
+
+7. **Appointment Reminder System**
+   "Reduce no-shows by 60% with intelligent multi-channel reminders and easy rescheduling"
+
+8. **CRM Integration & Data Entry**
+   "Eliminate manual data entry – automatically sync customer interactions across your systems"
+
+### 4. How It Works Section
+Three-step process with icons:
+1. **Discovery Call** – "We learn about your business and identify automation opportunities"
+2. **Custom Build** – "We design and build AI solutions tailored to your workflows"
+3. **Launch & Support** – "We deploy, train your team, and provide ongoing support"
+
+### 5. Industries We Serve
+Visual grid showing:
+- Healthcare & Dental Practices
+- Restaurants & Hospitality
+- Professional Services (Accountants, Solicitors)
+- Trades & Home Services
+- Retail & E-commerce
+- Property & Estate Agents
+
+### 6. Testimonials Section
+Headline: "Trusted by Industry Leaders"
+
+Testimonial 1:
+"Nexus Automations transformed how we handle customer data processing. Their technical expertise and understanding of enterprise requirements made them an invaluable partner."
+– Technology Director, TransUnion
+
+Testimonial 2:
+"Working with Viren and his team on our booking and customer systems was seamless. They delivered robust solutions that scaled with our growth."
+– IT Manager, Jet2.com
+
+Testimonial 3:
+"The automation solutions implemented by Nexus significantly reduced our manual processing time and improved accuracy across our claims handling."
+– Operations Lead, Covea Insurance
+
+Display company logos: TransUnion, Jet2.com, Covea Insurance, AXA
+
+### 7. Why Choose Us Section
+- 26+ years software development experience
+- Enterprise-grade solutions at SMB-friendly prices
+- UK-based team, UK data compliance
+- Ongoing support and optimisation included
+- No long-term contracts – month-to-month available
+
+### 8. FAQ Section (Collapsible)
+- "How long does implementation take?" (Typically 1-2 weeks)
+- "Do I need technical knowledge?" (No, we handle everything)
+- "What if I need changes later?" (Included in support)
+- "Is my data secure?" (Yes, UK GDPR compliant, enterprise-grade security)
+- "What's the pricing?" (Custom quotes based on needs, starting from £299/month)
+
+### 9. CTA Section
+- Headline: "Ready to Automate Your Business?"
+- Subtext: "Book a free 30-minute consultation to discover how AI can save you 20+ hours per week"
+- Button: "Get Your Free Automation Audit"
+- Secondary: "Or call us: +44 7576 140737"
+
+### 10. Footer
+- Nexus Automations logo
+- "A trading name of VPN Software Limited"
+- Registered in England & Wales
+- Links: Privacy Policy, Terms of Service
+- Email: Hi@nexus-automations.co.uk
+- Phone: +44 7576 140737
+- LinkedIn icon
+- Website: nexus-automations.co.uk
+- Copyright 2025
+
+## Technical Requirements
+- Fully responsive (mobile-first)
+- Fast loading, optimised images
+- Smooth scroll navigation
+- Subtle animations on scroll (fade-in sections)
+- Contact form with validation
+- SEO-optimised meta tags
+- Cookie consent banner (GDPR)
+
+## Images Needed
+- Generate professional hero image: Abstract AI/automation themed, blue tones, suggests connectivity and efficiency
+- Service icons: Simple, consistent line icons for each service
+- Industry icons: Representing each sector served
+- Team/trust image: Professional, approachable, UK business setting
+
+## Tone of Voice
+- Professional but not corporate-stuffy
+- Confident but not arrogant
+- Focus on benefits and outcomes, not technical jargon
+- Speak directly to business owners' pain points
